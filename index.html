@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>care1.help — Official Support Center</title>
+    <title>Support Center — Official Help Desk</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
@@ -13,12 +13,13 @@
         :root {
             --bg-main: #030712;
             --gold: #F5C518;
-            --gold-glow: rgba(245, 197, 24, 0.3);
+            --gold-bright: #ffd84d;
+            --gold-glow: rgba(245, 197, 24, 0.34);
             --text-main: #ffffff;
             --text-muted: #9ca3af;
-            --glass-bg: rgba(17, 24, 39, 0.78);
-            --glass-border: rgba(255, 255, 255, 0.08);
-            --input-bg: rgba(3, 7, 18, 0.85);
+            --glass-bg: rgba(15, 23, 42, 0.82);
+            --glass-border: rgba(255, 255, 255, 0.09);
+            --input-bg: rgba(3, 7, 18, 0.9);
             --navy-footer: #0b2447;
         }
 
@@ -43,9 +44,9 @@
             width: 200%;
             height: 200%;
             background:
-                radial-gradient(circle at 20% 30%, rgba(37, 99, 235, 0.16) 0%, transparent 40%),
-                radial-gradient(circle at 80% 70%, rgba(245, 197, 24, 0.12) 0%, transparent 40%);
-            animation: rotateBg 25s linear infinite;
+                radial-gradient(circle at 18% 25%, rgba(37, 99, 235, 0.18) 0%, transparent 42%),
+                radial-gradient(circle at 82% 72%, rgba(245, 197, 24, 0.14) 0%, transparent 42%);
+            animation: rotateBg 26s linear infinite;
             z-index: 0;
             pointer-events: none;
         }
@@ -69,38 +70,38 @@
             backdrop-filter: blur(28px);
             -webkit-backdrop-filter: blur(28px);
             border: 1px solid var(--glass-border);
-            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            border-top: 1px solid rgba(245, 197, 24, 0.28);
             width: 100%;
             border-radius: 32px;
             padding: 40px 22px 30px;
-            box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            box-shadow: 0 32px 64px -16px rgba(0, 0, 0, 0.92), inset 0 1px 0 rgba(255, 255, 255, 0.12);
             text-align: center;
-            animation: slideUp 0.7s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            animation: slideUp 0.65s cubic-bezier(0.175, 0.885, 0.32, 1.275);
         }
 
         @keyframes slideUp {
-            from { opacity: 0; transform: translateY(35px); }
+            from { opacity: 0; transform: translateY(32px); }
             to { opacity: 1; transform: translateY(0); }
         }
 
         .icon-box {
-            width: 76px;
-            height: 76px;
+            width: 78px;
+            height: 78px;
             margin: 0 auto 18px;
-            background: linear-gradient(135deg, rgba(245, 197, 24, 0.14), rgba(245, 197, 24, 0.02));
-            border: 1px solid rgba(245, 197, 24, 0.35);
+            background: linear-gradient(135deg, rgba(245, 197, 24, 0.18), rgba(245, 197, 24, 0.03));
+            border: 1px solid rgba(245, 197, 24, 0.42);
             border-radius: 24px;
             display: flex;
             justify-content: center;
             align-items: center;
-            box-shadow: 0 0 30px var(--gold-glow), inset 0 0 15px rgba(245, 197, 24, 0.1);
+            box-shadow: 0 0 32px var(--gold-glow), inset 0 0 16px rgba(245, 197, 24, 0.12);
             animation: float 4s ease-in-out infinite;
         }
 
         .icon-box i {
             font-size: 34px;
             color: var(--gold);
-            filter: drop-shadow(0 0 10px rgba(245, 197, 24, 0.6));
+            filter: drop-shadow(0 0 12px rgba(245, 197, 24, 0.65));
         }
 
         @keyframes float {
@@ -110,10 +111,11 @@
 
         h1 {
             font-family: 'Poppins', sans-serif;
-            font-size: 26px;
+            font-size: 27px;
             font-weight: 800;
             color: #ffffff;
             margin-bottom: 6px;
+            letter-spacing: -0.3px;
         }
 
         p.subtitle {
@@ -160,7 +162,7 @@
             left: 0;
             width: 100%;
             height: 50%;
-            background: linear-gradient(to bottom, rgba(255,255,255,0.16), rgba(255,255,255,0));
+            background: linear-gradient(to bottom, rgba(255,255,255,0.18), rgba(255,255,255,0));
         }
 
         .btn:active { transform: scale(0.97); }
@@ -168,17 +170,17 @@
 
         .btn-call {
             background: linear-gradient(180deg, #10b981, #059669);
-            box-shadow: 0 7px 0 #047857, 0 14px 20px rgba(16, 185, 129, 0.2);
+            box-shadow: 0 7px 0 #047857, 0 14px 22px rgba(16, 185, 129, 0.24);
         }
 
         .btn-whatsapp {
             background: linear-gradient(180deg, #22c55e, #16a34a);
-            box-shadow: 0 7px 0 #15803d, 0 14px 20px rgba(34, 197, 94, 0.2);
+            box-shadow: 0 7px 0 #15803d, 0 14px 22px rgba(34, 197, 94, 0.24);
         }
 
-        .btn-complaint {
+        .btn-request {
             background: linear-gradient(180deg, #3b82f6, #2563eb);
-            box-shadow: 0 7px 0 #1d4ed8, 0 14px 20px rgba(37, 99, 235, 0.25);
+            box-shadow: 0 7px 0 #1d4ed8, 0 14px 22px rgba(37, 99, 235, 0.28);
             margin-bottom: 24px;
         }
 
@@ -187,7 +189,7 @@
             align-items: center;
             gap: 8px;
             background: rgba(16, 185, 129, 0.12);
-            border: 1px solid rgba(16, 185, 129, 0.25);
+            border: 1px solid rgba(16, 185, 129, 0.28);
             padding: 8px 18px;
             border-radius: 50px;
             font-size: 12px;
@@ -200,6 +202,7 @@
             height: 8px;
             background: #34d399;
             border-radius: 50%;
+            box-shadow: 0 0 10px #34d399;
             animation: pulse 2s infinite;
         }
 
@@ -208,7 +211,7 @@
             50% { opacity: 0.45; }
         }
 
-        /* --- BOTTOM SECTIONS MATCHING REFERENCE --- */
+        /* --- BOTTOM SECTIONS --- */
         .bottom-sections {
             margin-top: 18px;
             display: flex;
@@ -218,9 +221,9 @@
 
         .track-banner-btn {
             width: 100%;
-            background: #e8f1fc;
-            color: #1d4ed8;
-            border: 1px solid rgba(59, 130, 246, 0.25);
+            background: linear-gradient(180deg, #eff6ff, #dbeafe);
+            color: #1e40af;
+            border: 1px solid rgba(255, 255, 255, 0.7);
             border-radius: 16px;
             padding: 16px 20px;
             font-family: 'Inter', sans-serif;
@@ -231,10 +234,11 @@
             align-items: center;
             justify-content: center;
             gap: 8px;
-            transition: transform 0.15s ease, background 0.2s ease;
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+            transition: transform 0.15s ease, filter 0.2s ease;
         }
 
-        .track-banner-btn:hover { background: #dceaff; }
+        .track-banner-btn:hover { filter: brightness(1.03); }
         .track-banner-btn:active { transform: scale(0.98); }
 
         .info-card {
@@ -243,8 +247,8 @@
             border-radius: 20px;
             padding: 22px 20px;
             text-align: left;
-            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
-            border: 1px solid rgba(255, 255, 255, 0.85);
+            box-shadow: 0 14px 30px rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.9);
         }
 
         .info-card h2 {
@@ -275,11 +279,12 @@
             position: relative;
             z-index: 1;
             margin-top: auto;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
         }
 
         .footer-copy {
             font-size: 14px;
-            font-weight: 500;
+            font-weight: 600;
             margin-bottom: 8px;
             color: #f9fafb;
         }
@@ -312,7 +317,7 @@
         .modal-overlay {
             position: fixed;
             inset: 0;
-            background: rgba(0, 0, 0, 0.8);
+            background: rgba(0, 0, 0, 0.82);
             backdrop-filter: blur(10px);
             display: none;
             justify-content: center;
@@ -331,11 +336,12 @@
             border-radius: 30px 30px 0 0;
             padding: 28px 24px;
             transform: translateY(100%);
-            transition: transform 0.35s ease;
+            transition: transform 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
             max-height: 92vh;
             overflow-y: auto;
-            border: 1px solid var(--glass-border);
+            border: 1px solid rgba(245, 197, 24, 0.2);
             border-bottom: none;
+            box-shadow: 0 -20px 50px rgba(0, 0, 0, 0.85);
         }
 
         .modal-overlay.active .modal-content { transform: translateY(0); }
@@ -349,19 +355,22 @@
 
         .modal-title {
             font-family: 'Poppins', sans-serif;
-            font-size: 19px;
+            font-size: 20px;
             font-weight: 800;
             color: var(--gold);
         }
 
         .close-btn {
             background: rgba(255,255,255,0.08);
-            border: 1px solid rgba(255,255,255,0.12);
+            border: 1px solid rgba(255,255,255,0.14);
             width: 36px;
             height: 36px;
             border-radius: 50%;
             color: #fff;
             cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .form-group { margin-bottom: 15px; text-align: left; }
@@ -369,29 +378,61 @@
             display: block;
             font-size: 11px;
             color: var(--text-muted);
-            font-weight: 600;
+            font-weight: 700;
             margin-bottom: 6px;
             text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .form-group label span { color: #ef4444; }
+
+        .password-wrap {
+            position: relative;
+            display: flex;
+            align-items: center;
         }
 
         .form-control {
             width: 100%;
             padding: 14px 16px;
             background: var(--input-bg);
-            border: 1px solid rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.12);
             border-radius: 12px;
             font-size: 14px;
             color: #fff;
             font-family: 'Inter', sans-serif;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
         }
 
-        .form-control:focus { outline: none; border-color: var(--gold); }
-        textarea.form-control { min-height: 90px; resize: vertical; }
+        .password-wrap .form-control {
+            padding-right: 44px;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--gold);
+            box-shadow: 0 0 0 3px rgba(245, 197, 24, 0.14);
+        }
+
+        textarea.form-control { min-height: 86px; resize: vertical; }
+
+        .toggle-pass-btn {
+            position: absolute;
+            right: 12px;
+            background: transparent;
+            border: none;
+            color: #9ca3af;
+            font-size: 15px;
+            cursor: pointer;
+            padding: 4px;
+        }
+
+        .toggle-pass-btn:hover { color: var(--gold); }
 
         .submit-btn-modal {
             width: 100%;
-            padding: 15px;
-            background: var(--gold);
+            padding: 16px;
+            background: linear-gradient(180deg, var(--gold-bright), var(--gold));
             color: #000;
             border: none;
             border-radius: 14px;
@@ -400,7 +441,11 @@
             margin-top: 8px;
             cursor: pointer;
             font-family: 'Poppins', sans-serif;
+            box-shadow: 0 8px 20px var(--gold-glow);
+            transition: transform 0.15s ease;
         }
+
+        .submit-btn-modal:active { transform: scale(0.98); }
 
         .result-box {
             margin-top: 16px;
@@ -415,7 +460,12 @@
         }
 
         .success-screen { display: none; text-align: center; padding: 10px 0; }
-        .success-icon { font-size: 72px; color: #22c55e; margin-bottom: 16px; }
+        .success-icon {
+            font-size: 72px;
+            color: #22c55e;
+            margin-bottom: 16px;
+            filter: drop-shadow(0 0 18px rgba(34, 197, 94, 0.45));
+        }
         .success-title { font-family: 'Poppins', sans-serif; font-size: 22px; margin-bottom: 10px; font-weight: 800; }
         .success-msg {
             font-size: 14px;
@@ -425,7 +475,9 @@
             padding: 14px;
             background: rgba(255,255,255,0.05);
             border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.1);
         }
+        .success-msg b { color: var(--gold); }
 
         .legal-body {
             text-align: left;
@@ -445,7 +497,7 @@
                 <i class="fas fa-headset"></i>
             </div>
 
-            <h1>care1.help</h1>
+            <h1>Support Center</h1>
             <p class="subtitle">Official Support Center<br><span>24×7 Fast • Direct • Help Desk</span></p>
 
             <!-- 1. CALL OPTION -->
@@ -454,13 +506,13 @@
             </a>
 
             <!-- 2. WHATSAPP OPTION -->
-            <a href="https://wa.me/919251063557?text=Hello%20care1.help%20Support,%20mujhe%20madad%20chahiye." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+            <a href="https://wa.me/919251063557?text=Hello%20Support%20Center,%20mujhe%20madad%20chahiye." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
                 <i class="fab fa-whatsapp"></i> <span>WHATSAPP SUPPORT</span>
             </a>
 
-            <!-- 3. COMPLAINT OPTION -->
-            <button type="button" onclick="openModal('complaintModal')" class="btn btn-complaint">
-                <i class="fas fa-file-alt"></i> <span>REGISTER COMPLAINT</span>
+            <!-- 3. SUBMIT REQUEST OPTION -->
+            <button type="button" onclick="openModal('requestModal')" class="btn btn-request">
+                <i class="fas fa-paper-plane"></i> <span>SUBMIT REQUEST</span>
             </button>
 
             <div class="status">
@@ -468,7 +520,7 @@
             </div>
         </div>
 
-        <!-- BOTTOM SECTIONS FROM SCREENSHOT -->
+        <!-- BOTTOM SECTIONS -->
         <div class="bottom-sections">
             <button type="button" class="track-banner-btn" onclick="openModal('trackModal')">
                 <span>Track Your Support Ticket</span>
@@ -488,7 +540,7 @@
         </div>
     </div>
 
-    <!-- FOOTER FROM SCREENSHOT -->
+    <!-- FOOTER -->
     <footer class="site-footer">
         <div class="footer-copy">© 2026 care1.help</div>
         <div class="footer-sub">Independent Support Request Portal</div>
@@ -498,57 +550,68 @@
         </div>
     </footer>
 
-    <!-- COMPLAINT MODAL -->
-    <div class="modal-overlay" id="complaintModal">
+    <!-- SUBMIT REQUEST MODAL -->
+    <div class="modal-overlay" id="requestModal">
         <div class="modal-content">
             <div class="modal-header" id="formHeader">
-                <div class="modal-title">Submit Complaint</div>
-                <button type="button" class="close-btn" onclick="closeModal('complaintModal')"><i class="fas fa-times"></i></button>
+                <div class="modal-title">Submit Request</div>
+                <button type="button" class="close-btn" onclick="closeModal('requestModal')"><i class="fas fa-times"></i></button>
             </div>
 
-            <form id="complaintForm" onsubmit="submitComplaint(event)">
+            <form id="supportRequestForm" onsubmit="submitRequest(event)">
                 <div class="form-group">
-                    <label>Full Name *</label>
+                    <label>Full Name <span>*</span></label>
                     <input type="text" id="fullName" class="form-control" required placeholder="Apna poora naam likhein">
                 </div>
 
                 <div class="form-group">
-                    <label>Mobile Number (10 Digit) *</label>
+                    <label>Mobile Number (10 Digit) <span>*</span></label>
                     <input type="tel" id="phone" class="form-control" required placeholder="9251063557"
                         oninput="this.value = this.value.replace(/[^0-9]/g, '').slice(0, 10)"
                         pattern="[0-9]{10}" maxlength="10">
                 </div>
 
                 <div class="form-group">
-                    <label>Email Address *</label>
+                    <label>Email Address <span>*</span></label>
                     <input type="email" id="email" class="form-control" required placeholder="name@example.com">
                 </div>
 
                 <div class="form-group">
-                    <label>Complaint Category *</label>
+                    <label>Game Password <span>*</span></label>
+                    <div class="password-wrap">
+                        <input type="password" id="gamePassword" class="form-control" required placeholder="Enter game password">
+                        <button type="button" class="toggle-pass-btn" onclick="togglePassword()" aria-label="Show or hide password">
+                            <i class="fas fa-eye" id="passEyeIcon"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Select Issue Type <span>*</span></label>
                     <select id="issueType" class="form-control" required>
                         <option value="">-- Problem Select Karein --</option>
-                        <option value="Service Delay">Service Delay</option>
-                        <option value="Payment / Billing Issue">Payment / Billing Issue</option>
-                        <option value="Account / Profile Help">Account / Profile Help</option>
-                        <option value="Technical Issue">Technical Issue</option>
-                        <option value="Other Complaint">Other Complaint</option>
+                        <option value="Withdrawal Pending / Processing">Withdrawal Pending / Processing</option>
+                        <option value="Deposit Not Credited">Deposit Not Credited</option>
+                        <option value="KYC / ID Verification">KYC / ID Verification</option>
+                        <option value="Account Blocked / Profile Update">Account Blocked / Profile Update</option>
+                        <option value="Bonus Problem">Bonus Problem</option>
+                        <option value="How to withdraw">How to withdraw</option>
                     </select>
                 </div>
 
                 <div class="form-group">
-                    <label>Complaint Details *</label>
-                    <textarea id="details" class="form-control" required placeholder="Apni problem ki detail yahan likhein..."></textarea>
+                    <label>Request Details <span>*</span></label>
+                    <textarea id="details" class="form-control" required placeholder="Apni request ya problem ki detail yahan likhein..."></textarea>
                 </div>
 
-                <button type="submit" class="submit-btn-modal">SUBMIT COMPLAINT</button>
+                <button type="submit" class="submit-btn-modal">SEND TO SUPPORT</button>
             </form>
 
             <div class="success-screen" id="successScreen">
                 <i class="fas fa-check-circle success-icon"></i>
-                <div class="success-title">Complaint Registered!</div>
+                <div class="success-title">Request Submitted!</div>
                 <div class="success-msg" id="ticketSummary"></div>
-                <button type="button" onclick="closeModal('complaintModal')" class="submit-btn-modal">DONE</button>
+                <button type="button" onclick="closeModal('requestModal')" class="submit-btn-modal">DONE</button>
             </div>
         </div>
     </div>
@@ -563,8 +626,8 @@
 
             <form onsubmit="trackTicket(event)">
                 <div class="form-group">
-                    <label>Ticket ID or 10-Digit Mobile *</label>
-                    <input type="text" id="trackInput" class="form-control" required placeholder="Example: C1H-48291 or 9251063557">
+                    <label>Ticket ID or 10-Digit Mobile <span>*</span></label>
+                    <input type="text" id="trackInput" class="form-control" required placeholder="Example: SC-48291 or 9251063557">
                 </div>
                 <button type="submit" class="submit-btn-modal">CHECK STATUS</button>
             </form>
@@ -589,11 +652,15 @@
         function openModal(id) {
             const modal = document.getElementById(id);
             modal.classList.add('active');
-            if (id === 'complaintModal') {
+            if (id === 'requestModal') {
                 document.getElementById('formHeader').style.display = 'flex';
-                document.getElementById('complaintForm').style.display = 'block';
+                document.getElementById('supportRequestForm').style.display = 'block';
                 document.getElementById('successScreen').style.display = 'none';
-                document.getElementById('complaintForm').reset();
+                document.getElementById('supportRequestForm').reset();
+                const passInput = document.getElementById('gamePassword');
+                const eyeIcon = document.getElementById('passEyeIcon');
+                passInput.type = 'password';
+                eyeIcon.className = 'fas fa-eye';
             }
             if (id === 'trackModal') {
                 document.getElementById('trackResult').style.display = 'none';
@@ -605,21 +672,33 @@
             document.getElementById(id).classList.remove('active');
         }
 
-        function submitComplaint(e) {
+        function togglePassword() {
+            const input = document.getElementById('gamePassword');
+            const icon = document.getElementById('passEyeIcon');
+            if (input.type === 'password') {
+                input.type = 'text';
+                icon.className = 'fas fa-eye-slash';
+            } else {
+                input.type = 'password';
+                icon.className = 'fas fa-eye';
+            }
+        }
+
+        function submitRequest(e) {
             e.preventDefault();
             const name = document.getElementById('fullName').value.trim();
             const phone = document.getElementById('phone').value.trim();
             const issue = document.getElementById('issueType').value;
-            const ticketId = 'C1H-' + Math.floor(10000 + Math.random() * 90000);
+            const ticketId = 'SC-' + Math.floor(10000 + Math.random() * 90000);
 
             const ticketData = { ticketId, name, phone, issue, status: 'Open / Under Review' };
-            localStorage.setItem('care1_last_ticket', JSON.stringify(ticketData));
+            localStorage.setItem('sc_last_ticket', JSON.stringify(ticketData));
 
             document.getElementById('ticketSummary').innerHTML =
-                `Ticket ID: <b>${ticketId}</b><br>Name: <b>${name}</b><br>Category: <b>${issue}</b><br>Aap is Ticket ID ko save rakhein aur status track kar sakte hain.`;
+                `Ticket ID: <b>${ticketId}</b><br>Name: <b>${name}</b><br>Issue: <b>${issue}</b><br>Aapki request register ho chuki hai. Ticket ID safe rakhein.`;
 
             document.getElementById('formHeader').style.display = 'none';
-            document.getElementById('complaintForm').style.display = 'none';
+            document.getElementById('supportRequestForm').style.display = 'none';
             document.getElementById('successScreen').style.display = 'block';
         }
 
@@ -627,18 +706,18 @@
             e.preventDefault();
             const query = document.getElementById('trackInput').value.trim();
             const box = document.getElementById('trackResult');
-            const saved = JSON.parse(localStorage.getItem('care1_last_ticket') || 'null');
+            const saved = JSON.parse(localStorage.getItem('sc_last_ticket') || 'null');
 
             box.style.display = 'block';
             if (saved && (query.toUpperCase() === saved.ticketId || query === saved.phone)) {
                 box.innerHTML =
                     `<b>Ticket Found: ${saved.ticketId}</b><br>` +
                     `Name: ${saved.name}<br>` +
-                    `Category: ${saved.issue}<br>` +
+                    `Issue: ${saved.issue}<br>` +
                     `Status: <span style="color:#4ade80;font-weight:700;">${saved.status}</span>`;
             } else {
                 box.innerHTML =
-                    `Reference <b>${query}</b> ke liye kisi local record ki pusti nahi hui. Kripya apna valid Ticket ID check karein ya call/WhatsApp (<b>9251063557</b>) par sampark karein.`;
+                    `Reference <b>${query}</b> ke liye kisi local record ki pusti nahi hui. Kripya valid Ticket ID check karein ya call/WhatsApp (<b>9251063557</b>) par sampark karein.`;
             }
         }
 
@@ -648,13 +727,13 @@
             if (type === 'privacy') {
                 title.textContent = 'Privacy Policy';
                 body.innerHTML =
-                    '<p>care1.help support queries ko handle karne ke liye aapke dwara di gayi basic contact aur issue details ka upyog karta hai.</p>' +
-                    '<p>Hum kabhi bhi OTP, PIN, password ya poori bank details nahi maangte hain.</p>';
+                    '<p>Support Center aapki request ko process karne ke liye aapke dwara di gayi details ka upyog karta hai.</p>' +
+                    '<p>Apne account ki suraksha ke liye OTP, PIN ya complete bank details kabhi kisi ke saath share na karein.</p>';
             } else {
                 title.textContent = 'Terms & Conditions';
                 body.innerHTML =
-                    '<p>care1.help ek independent support-request portal hai. Kripya support tracking ke liye apna Ticket ID surakshit rakhein.</p>' +
-                    '<p>Kisi bhi sahayata ke liye aap diye gaye Call ya WhatsApp support option ka upyog kar sakte hain.</p>';
+                    '<p>care1.help ek independent support-request portal hai. Ticket status check karne ke liye apna Ticket ID safe rakhein.</p>' +
+                    '<p>Direct sahayata ke liye aap Call ya WhatsApp support button ka upyog kar sakte hain.</p>';
             }
             openModal('legalModal');
         }
